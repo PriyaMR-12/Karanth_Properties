@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: karanth
+      POSTGRES_PASSWORD: karanth
+      POSTGRES_DB: karanth_properties
+    ports:
+      - "5432:5432"
+    volumes:
+      - karanth_pg:/var/lib/postgresql/data
+
+volumes:
+  karanth_pg:
